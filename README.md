@@ -4,7 +4,7 @@
 [![make.fun rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76/Shanumameyra/pajamas-all-day-excuse/rank.svg)](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76)
 [![make.fun reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76/Shanumameyra/pajamas-all-day-excuse/reward.svg)](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76)
 
-Entry for [The Funniest One-Line Excuse for Wearing Pajamas All Day](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76) on make.fun.
+Entry for [The Funniest One-Line Excuse for Wearing Pajamas All Day](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76) on make.fun.
 
 `main.py` writes exactly one line (149 characters) to `/output/entry.txt`:
 
